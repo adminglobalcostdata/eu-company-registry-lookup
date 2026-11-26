@@ -1,0 +1,14 @@
+{
+  "queries": [
+    "Danone",
+    "923609016",
+    "0112038-9"
+  ],
+  "countries": [
+    "FR",
+    "NO",
+    "FI"
+  ],
+  "maxResultsPerQuery": 3,
+  "maxResults": 20
+}
