@@ -1,6 +1,6 @@
 # EU Company Registry Lookup: France, Norway, Finland
 
-[![Apify Actor](https://img.shields.io/badge/Apify-Actor-1f6feb)](https://apify.com/phonic_lily/eu-company-registry-lookup) ![Pricing](https://img.shields.io/badge/pricing-pay%%20per%%20result-green) ![AI](https://img.shields.io/badge/AI-LLM%%20powered-purple)
+[![Apify Actor](https://img.shields.io/badge/Apify-Actor-1f6feb)](https://apify.com/phonic_lily/eu-company-registry-lookup) ![Pricing](https://img.shields.io/badge/pricing-pay%%20per%%20result-green)
 
 Look up companies live in three official open business registers (France SIRENE/RNE, Norway Enhetsregisteret, Finland PRH/YTJ) by name, registration number or VAT number, returned in one schema: legal form, status, NACE activity, VAT, address, employees. No director data. Pay per record.
 
