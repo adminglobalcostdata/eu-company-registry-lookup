@@ -189,4 +189,4 @@ Found a wrong result or want a field added? Open an issue in this repository.
 
 ## More open data APIs
 
-Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples.
+Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples. Fields, extract and FAQ for this dataset: [adminglobalcostdata.github.io/datasets/eu-company-registry-lookup.html](https://adminglobalcostdata.github.io/datasets/eu-company-registry-lookup.html).
