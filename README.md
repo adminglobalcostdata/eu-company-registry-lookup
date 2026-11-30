@@ -186,3 +186,7 @@ Every record carries its `license` and `attribution`: keep them when you reuse t
 
 ## Feedback
 Found a wrong result or want a field added? Open an issue in this repository.
+
+## More open data APIs
+
+Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples.
